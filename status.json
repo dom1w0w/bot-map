@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": 1795912688034,
+ "generatedAt": 1795913457667,
  "clusters": [
   {
    "key": "leadership",
@@ -194,8 +194,8 @@
    "cluster": "other",
    "role": "Bot.",
    "lastActive": 1795826877788,
-   "events24h": 2,
-   "doing": "Standing by"
+   "events24h": 0,
+   "doing": "Idle"
   },
   {
    "id": "f91acbe015",
@@ -217,16 +217,6 @@
    "bot": "73c302280f",
    "kind": "reply",
    "t": 1795827210076
-  },
-  {
-   "bot": "e0f5d1b2f5",
-   "kind": "reply",
-   "t": 1795826877788
-  },
-  {
-   "bot": "e0f5d1b2f5",
-   "kind": "reply",
-   "t": 1795826874931
   }
  ]
 }
