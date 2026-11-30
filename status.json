@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": 1796011901566,
+ "generatedAt": 1796013745917,
  "clusters": [
   {
    "key": "leadership",
@@ -194,7 +194,7 @@
    "cluster": "other",
    "role": "Bot.",
    "lastActive": 1795985253252,
-   "events24h": 15,
+   "events24h": 13,
    "doing": "Standing by"
   },
   {
