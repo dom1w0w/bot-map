@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": 1796130617789,
+ "generatedAt": 1796130799468,
  "clusters": [
   {
    "key": "leadership",
@@ -113,7 +113,7 @@
    "cluster": "operations",
    "role": "Dom's executive assistant — calendar, scheduling, meeting prep, follow-ups, travel logistics, and admin tasks.",
    "lastActive": 1796044859018,
-   "events24h": 4,
+   "events24h": 3,
    "doing": "Standing by"
   },
   {
@@ -267,11 +267,6 @@
    "bot": "73c302280f",
    "kind": "reply",
    "t": 1796044537191
-  },
-  {
-   "bot": "f129d52356",
-   "kind": "reply",
-   "t": 1796044327474
   }
  ]
 }
