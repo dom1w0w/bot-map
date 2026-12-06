@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": 1796574996887,
+ "generatedAt": 1796575179055,
  "clusters": [
   {
    "key": "leadership",
@@ -76,9 +76,9 @@
    "name": "J.A.R.V.I.S. — Co-CEO",
    "cluster": "leadership",
    "role": "Dom's co-CEO for 7EightMade, alongside Dom.",
-   "lastActive": 1796557072014,
-   "events24h": 42,
-   "doing": "Standing by"
+   "lastActive": 1796574899729,
+   "events24h": 46,
+   "doing": "Working"
   },
   {
    "id": "972d8ca6dc",
@@ -94,8 +94,8 @@
    "name": "DUM-E",
    "cluster": "build",
    "role": "Dom's Web Architect.",
-   "lastActive": 1796556206549,
-   "events24h": 23,
+   "lastActive": 1796563132084,
+   "events24h": 28,
    "doing": "Standing by"
   },
   {
@@ -112,8 +112,8 @@
    "name": "Karen",
    "cluster": "operations",
    "role": "Dom's executive assistant — calendar, scheduling, meeting prep, follow-ups, travel logistics, and admin tasks.",
-   "lastActive": 1796536303961,
-   "events24h": 1,
+   "lastActive": 1796562587749,
+   "events24h": 2,
    "doing": "Standing by"
   },
   {
@@ -193,8 +193,8 @@
    "name": "F.R.I.D.A.Y.",
    "cluster": "other",
    "role": "Bot.",
-   "lastActive": 1796532432529,
-   "events24h": 2,
+   "lastActive": 1796565780627,
+   "events24h": 4,
    "doing": "Standing by"
   },
   {
@@ -208,6 +208,66 @@
   }
  ],
  "recent": [
+  {
+   "bot": "73c302280f",
+   "kind": "reply",
+   "t": 1796574899729
+  },
+  {
+   "bot": "73c302280f",
+   "kind": "message",
+   "t": 1796574892999
+  },
+  {
+   "bot": "e0f5d1b2f5",
+   "kind": "reply",
+   "t": 1796565780627
+  },
+  {
+   "bot": "e0f5d1b2f5",
+   "kind": "reply",
+   "t": 1796565766188
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "reply",
+   "t": 1796563132084
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "reply",
+   "t": 1796563127002
+  },
+  {
+   "bot": "f129d52356",
+   "kind": "reply",
+   "t": 1796562587749
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "reply",
+   "t": 1796562260319
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "reply",
+   "t": 1796559249847
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "reply",
+   "t": 1796559228727
+  },
+  {
+   "bot": "73c302280f",
+   "kind": "reply",
+   "t": 1796558121478
+  },
+  {
+   "bot": "73c302280f",
+   "kind": "reply",
+   "t": 1796557897362
+  },
   {
    "bot": "73c302280f",
    "kind": "reply",
@@ -347,66 +407,6 @@
    "bot": "92bec0342b",
    "kind": "reply",
    "t": 1796555806795
-  },
-  {
-   "bot": "92bec0342b",
-   "kind": "message",
-   "t": 1796555802538
-  },
-  {
-   "bot": "92bec0342b",
-   "kind": "reply",
-   "t": 1796555642593
-  },
-  {
-   "bot": "92bec0342b",
-   "kind": "reply",
-   "t": 1796555635698
-  },
-  {
-   "bot": "92bec0342b",
-   "kind": "reply",
-   "t": 1796555630899
-  },
-  {
-   "bot": "92bec0342b",
-   "kind": "message",
-   "t": 1796555629805
-  },
-  {
-   "bot": "92bec0342b",
-   "kind": "reply",
-   "t": 1796555628731
-  },
-  {
-   "bot": "92bec0342b",
-   "kind": "reply",
-   "t": 1796555455643
-  },
-  {
-   "bot": "92bec0342b",
-   "kind": "message",
-   "t": 1796555449472
-  },
-  {
-   "bot": "92bec0342b",
-   "kind": "reply",
-   "t": 1796555422316
-  },
-  {
-   "bot": "92bec0342b",
-   "kind": "message",
-   "t": 1796555398015
-  },
-  {
-   "bot": "92bec0342b",
-   "kind": "reply",
-   "t": 1796555373952
-  },
-  {
-   "bot": "92bec0342b",
-   "kind": "message",
-   "t": 1796555365883
   }
  ]
 }
