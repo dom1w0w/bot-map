@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": 1796555595737,
+ "generatedAt": 1796555687263,
  "clusters": [
   {
    "key": "leadership",
@@ -94,8 +94,8 @@
    "name": "DUM-E",
    "cluster": "build",
    "role": "Dom's Web Architect.",
-   "lastActive": 1796555455643,
-   "events24h": 9,
+   "lastActive": 1796555642593,
+   "events24h": 14,
    "doing": "Working"
   },
   {
@@ -208,6 +208,31 @@
   }
  ],
  "recent": [
+  {
+   "bot": "92bec0342b",
+   "kind": "reply",
+   "t": 1796555642593
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "reply",
+   "t": 1796555635698
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "reply",
+   "t": 1796555630899
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "message",
+   "t": 1796555629805
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "reply",
+   "t": 1796555628731
+  },
   {
    "bot": "92bec0342b",
    "kind": "reply",
