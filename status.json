@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": 1796555960453,
+ "generatedAt": 1796556051949,
  "clusters": [
   {
    "key": "leadership",
@@ -76,8 +76,8 @@
    "name": "J.A.R.V.I.S. — Co-CEO",
    "cluster": "leadership",
    "role": "Dom's co-CEO for 7EightMade, alongside Dom.",
-   "lastActive": 1796555901950,
-   "events24h": 25,
+   "lastActive": 1796556004084,
+   "events24h": 27,
    "doing": "Working"
   },
   {
@@ -94,8 +94,8 @@
    "name": "DUM-E",
    "cluster": "build",
    "role": "Dom's Web Architect.",
-   "lastActive": 1796555866324,
-   "events24h": 20,
+   "lastActive": 1796556005782,
+   "events24h": 21,
    "doing": "Working"
   },
   {
@@ -208,6 +208,21 @@
   }
  ],
  "recent": [
+  {
+   "bot": "92bec0342b",
+   "kind": "reply",
+   "t": 1796556005782
+  },
+  {
+   "bot": "73c302280f",
+   "kind": "reply",
+   "t": 1796556004084
+  },
+  {
+   "bot": "73c302280f",
+   "kind": "message",
+   "t": 1796555989954
+  },
   {
    "bot": "73c302280f",
    "kind": "reply",
@@ -392,21 +407,6 @@
    "bot": "73c302280f",
    "kind": "reply",
    "t": 1796514505665
-  },
-  {
-   "bot": "73c302280f",
-   "kind": "message",
-   "t": 1796514501236
-  },
-  {
-   "bot": "73c302280f",
-   "kind": "reply",
-   "t": 1796514481328
-  },
-  {
-   "bot": "73c302280f",
-   "kind": "reply",
-   "t": 1796514433158
   }
  ]
 }
