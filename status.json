@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": 1796555687263,
+ "generatedAt": 1796555868899,
  "clusters": [
   {
    "key": "leadership",
@@ -94,8 +94,8 @@
    "name": "DUM-E",
    "cluster": "build",
    "role": "Dom's Web Architect.",
-   "lastActive": 1796555642593,
-   "events24h": 14,
+   "lastActive": 1796555866324,
+   "events24h": 20,
    "doing": "Working"
   },
   {
@@ -208,6 +208,36 @@
   }
  ],
  "recent": [
+  {
+   "bot": "92bec0342b",
+   "kind": "reply",
+   "t": 1796555866324
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "message",
+   "t": 1796555852949
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "reply",
+   "t": 1796555837526
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "message",
+   "t": 1796555834042
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "reply",
+   "t": 1796555806795
+  },
+  {
+   "bot": "92bec0342b",
+   "kind": "message",
+   "t": 1796555802538
+  },
   {
    "bot": "92bec0342b",
    "kind": "reply",
@@ -377,36 +407,6 @@
    "bot": "73c302280f",
    "kind": "reply",
    "t": 1796514326605
-  },
-  {
-   "bot": "73c302280f",
-   "kind": "message",
-   "t": 1796514320055
-  },
-  {
-   "bot": "73c302280f",
-   "kind": "reply",
-   "t": 1796514262235
-  },
-  {
-   "bot": "73c302280f",
-   "kind": "message",
-   "t": 1796514252257
-  },
-  {
-   "bot": "73c302280f",
-   "kind": "message",
-   "t": 1796503390096
-  },
-  {
-   "bot": "73c302280f",
-   "kind": "message",
-   "t": 1796503389813
-  },
-  {
-   "bot": "f129d52356",
-   "kind": "reply",
-   "t": 1796476307509
   }
  ]
 }
